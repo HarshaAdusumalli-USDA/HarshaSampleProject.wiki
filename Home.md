@@ -9,7 +9,4 @@ Welcome to the HarshaSampleProject wiki!
 ### Scope:
 Limited to just developing the content on the page
 
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
+
