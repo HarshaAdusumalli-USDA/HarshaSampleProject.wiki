@@ -1,1 +1,1 @@
-This is a sidebar
+[Take to Sidebar page](https://github.com/harshaadusumalli/HarshaSampleProject/wiki/Custom-Sidebar)
